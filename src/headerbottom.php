@@ -1,7 +1,9 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
-		<link rel="stylesheet" type="text/css" href="assets/style.php"/>
+		<?php
+		echo '<link rel="stylesheet" type="text/css" href="assets/style.php"/>';
+		?>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	</head>
 	<body>
@@ -17,4 +19,5 @@
 			<a href="login">Log In</a>
 			<a href="register">Register</a>
 		</div>
+		<div style="display: inline-block;"><a href="settings?theme=default">board</a><a href="settings?theme=light">light</a><a href="settings?theme=dark">dark</a></div>
 		<br>

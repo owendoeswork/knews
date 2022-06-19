@@ -2,15 +2,66 @@
 header("Content-type: text/css");
 
 include "../settings.php";
-$font_family = "'Roboto Mono', monospace";
-$border = '5px solid black';
+
+if($_COOKIE['theme'] == 'default') {
+	$color = 'black';
+	$font_family = "'Roboto Mono', monospace";
+	$border = '5px solid black';
+	$background = '#FFFFE0';
+	$postbackground ='white';
+	$postcolor = 'black'; 
+	$buttoncolor= '#FFFFE0';
+	$buttontextcolor = 'black';
+	$buttonhovercolor = 'black';
+	$buttonhovertextcolor = 'white';
+	$boxshadow = '10px 10px darkgray';
+} else if($_COOKIE['theme'] == 'light') {
+	$color = 'black';
+	$font_family = "'Roboto Mono', monospace";
+	$border = '5px solid black';
+	$background = 'white';
+	$postbackground ='white';
+	$postcolor = 'black'; 
+	$buttoncolor= 'white';
+	$buttontextcolor = 'black';
+	$buttonhovercolor = 'black';
+	$buttonhovertextcolor = 'white';
+	$boxshadow = '10px 10px darkgray';
+} else if($_COOKIE['theme'] == 'dark') {
+	$color = 'white';
+	$font_family = "'Roboto Mono', monospace";
+	$border = '5px solid black';
+	$background = '#18212e';
+	$postbackground ='#242726';
+	$postcolor = 'white'; 
+	$buttoncolor= '#18212e';
+	$buttontextcolor = 'white';
+	$buttonhovercolor = 'black';
+	$buttonhovertextcolor = 'white';
+	$boxshadow = '10px 10px #07131d';
+} else {
+	$color = 'black';
+	$font_family = "'Roboto Mono', monospace";
+	$border = '5px solid black';
+	$background = '#FFFFE0';
+	$postbackground ='white';
+	$postcolor = 'black'; 
+	$buttoncolor= '#FFFFE0';
+	$buttontextcolor = 'black';
+	$buttonhovercolor = 'black';
+	$buttonhovertextcolor = 'white';
+	$boxshadow = '10px 10px darkgray';
+}
+
+
 ?>
 body {
-	background-color: #FFFFE0;
+	background-color: <?=$background?>;
 	font-family: <?=$font_family?>;
 }
 
 logo {
+	color: <?=$color?>;
 	display: inline-block;
 	width: 30%;
 }
@@ -21,8 +72,9 @@ logo {
 }
 
 .topmenubar a {
+	background-color: <?=$buttoncolor?>;
 	float: left;
-	color: black;
+	color: <?=$buttontextcolor?>;
 	text-align: center;
 	padding: 20px 18px;
 	text-decoration: none;
@@ -31,8 +83,8 @@ logo {
 }
 
 .topmenubar a:hover {
-	background-color: black;
-	color: white;
+	background-color: <?=$buttonhovercolor?>;
+	color: <?=$buttonhovertextcolor?>;
 	transition: background-color 1s, color 1s;
 }
 
@@ -41,14 +93,15 @@ logo {
 	min-width: 250px;
 	max-width: 425px;
 	display: inline-block;
-	background-color: white;
-	box-shadow: 10px 10px darkgray;
-	border: <?=$border?>;
 	margin: 0 auto; 
+	background-color: <?=$postbackground?>;
+	color: <?=$postcolor?>;	
+	box-shadow: <?=$boxshadow?>;
+	border: <?=$border?>;
 }
 
 .post a {
-	color: black;
+	color: <?=$buttontextcolor?>;
 	padding: 12px 10px;
 	text-decoration: none;
 	font-size: 17px;
@@ -56,8 +109,8 @@ logo {
 }
 
 .post a:hover {
-	background-color: black;
-	color: white;
+	background-color: <?=$buttonhovercolor?>;
+	color: <?=$buttonhovertextcolor?>;
 	transition: background-color 1s, color 1s;
 }
 
@@ -69,10 +122,11 @@ logo {
 	width: 50%;
 	min-width: 300px; 
 	max-width: 600px;
-	box-shadow: 10px 10px darkgray;
+	box-shadow: <?=$boxshadow?>;
 	margin: 0 auto;
 	border: <?=$border?>;
-	background-color: white;
+	background-color: <?=$postbackground?>;
+	color: <?=$postcolor?>;	
 }
 
 .text h2,p {
@@ -83,8 +137,9 @@ logo {
 	border: <?=$border?>; 
 	margin: 0 auto; 
 	width: 30%; 
-	background-color: white; 
-	box-shadow: 10px 10px darkgray; 
+	background-color: <?=$postbackground?>;
+	color: <?=$postcolor?>;	
+	box-shadow: <?=$boxshadow?>; 
 	min-width: 250px; 
 	max-width: 500px;
 }
