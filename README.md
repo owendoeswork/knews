@@ -3,6 +3,6 @@ A social network for writers that values privacy.
 # Mission
 Create a social media network that doesn't rely on harvesting and selling user data, and foster a creative enviornment for users.
 # Feature Roadmap
--Add accounts login and registration
--Add posting abilities
--Customize themes using style.php and settings.php utilizing PHP cookies
+-Add accounts login and registration  
+-Add posting abilities  
+-Customize themes using style.php and settings.php utilizing PHP cookies  
