@@ -9,3 +9,4 @@ Create a social media network that doesn't rely on harvesting and selling user d
 - SECURE CODE FROM XSS
 - Release to public
 - Add anti-spam features
+- Add API for external use
