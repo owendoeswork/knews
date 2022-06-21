@@ -5,13 +5,14 @@
 		}
 	}
 	
-	if(isset($_COOKIE['consent']) == '1') {
-		if(!empty($_GET['theme']) && $_COOKIE['consent'] == '1'){
-			$theme = htmlspecialchars($_GET['theme']);
-			setcookie('theme', $theme, time() + (86400 * 30), '/');
-			header("Location: index");
-		} else if(!empty($_GET['theme']) && $_COOKIE['consent'] == '0') {
-			echo '<p>you dont have cookies enabled dingus</p>';
+	//probably need to work on this code to include some '&&'s
+	if(isset($_COOKIE['consent'])) {
+		if($_COOKIE['consent'] == '1') {
+			if(!empty($_GET['theme'])){
+				$theme = htmlspecialchars($_GET['theme']);
+				setcookie('theme', $theme, time() + (86400 * 30), '/');
+				header("Location: index");
+			}
 		}
 	}
 	
