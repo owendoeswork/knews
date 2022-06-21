@@ -3,8 +3,6 @@ header("Content-type: text/css");
 
 include "../settings.php";
 
-// test commit
-
 if(isset($_COOKIE['theme'])) {
 	if($_COOKIE['theme'] == 'default') {
 		$color = 'black';
@@ -12,12 +10,13 @@ if(isset($_COOKIE['theme'])) {
 		$border = '5px solid black';
 		$background = '#FFFFE0';
 		$postbackground ='white';
-		$postcolor = 'black'; 
+		$postcolor = '#636363'; 
 		$buttoncolor= '#FFFFE0';
 		$buttontextcolor = 'black';
 		$buttonhovercolor = 'black';
 		$buttonhovertextcolor = 'white';
-		$boxshadow = '10px 10px darkgray';
+		$boxshadow = '10px 10px darkgray'; 
+		$bcolour = 'black';
 	} else if($_COOKIE['theme'] == 'light') {
 		$color = 'black';
 		$font_family = "'Roboto Mono', monospace";
@@ -30,18 +29,20 @@ if(isset($_COOKIE['theme'])) {
 		$buttonhovercolor = 'black';
 		$buttonhovertextcolor = 'white';
 		$boxshadow = '10px 10px darkgray';
+		$bcolour = 'black';
 	} else if($_COOKIE['theme'] == 'dark') {
 		$color = 'white';
 		$font_family = "'Roboto Mono', monospace";
 		$border = '5px solid black';
-		$background = '#18212e';
-		$postbackground ='#242726';
-		$postcolor = 'white'; 
-		$buttoncolor= '#18212e';
-		$buttontextcolor = 'white';
+		$background = '#232323';
+		$postbackground ='#282828';
+		$postcolor = '#636363'; 
+		$buttoncolor= 'bg';
+		$buttontextcolor = 'gray';
 		$buttonhovercolor = 'black';
 		$buttonhovertextcolor = 'white';
-		$boxshadow = '10px 10px #07131d';
+		$boxshadow = '10px 10px #161616';
+		$bcolour = '#898989';
 	} else {
 		$color = 'black';
 		$font_family = "'Roboto Mono', monospace";
@@ -54,6 +55,7 @@ if(isset($_COOKIE['theme'])) {
 		$buttonhovercolor = 'black';
 		$buttonhovertextcolor = 'white';
 		$boxshadow = '10px 10px darkgray';
+		$bcolour = '#898989';
 	}
 } else {
 	$color = 'black';
@@ -67,6 +69,7 @@ if(isset($_COOKIE['theme'])) {
 	$buttonhovercolor = 'black';
 	$buttonhovertextcolor = 'white';
 	$boxshadow = '10px 10px darkgray';
+	$bcolour = '#898989';
 }
 
 
@@ -87,7 +90,7 @@ svg#themebutton:hover{
     }
 
 logo {
-	color: <?=$color?>;
+	color: <?=$bcolour?>;
 	display: inline-block;
 	width: 30%;
 }
@@ -170,6 +173,12 @@ logo {
 	max-width: 500px;
 }
 
+.messagebox h2 {
+
+	color: <?=$bcolour?>
+
+}
+
 svg {
 	border-radius: 5px;
 	padding: 10px
@@ -199,7 +208,16 @@ svg:hover {
 	transition: background-color 1s, color 1s;
 }
 
+.footer {
+	color: #383838;
+}
 
+.footer a {
+
+	color: #383838;
+	text-decoration-color: #727272;
+
+}
 
 .cookie-bar {
 	position: fixed;
