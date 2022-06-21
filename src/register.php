@@ -11,7 +11,7 @@
 			<p style="margin: 20px;">
 				
 			</p>
-		</div>
+	</div>
 <?php
 	include "footer.php";
 ?>

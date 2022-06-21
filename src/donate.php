@@ -2,7 +2,7 @@
 	include "settings.php";
 	include "headertop.php";
 ?>
-<title>knews.place - Donate</title>
+		<title>knews.place - Donate</title>
 <?php
 	include "headerbottom.php";
 ?>
