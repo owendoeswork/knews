@@ -5,6 +5,7 @@
 	
 	//probably need to work on this code to include some '&&'s
 	// i did it
+	//thanks :)
 	if(isset($_COOKIE['consent']) && $_COOKIE['consent'] == '1' && !empty($_GET['theme'])){
 		$theme = htmlspecialchars($_GET['theme']);
 		setcookie('theme', $theme, time() + (86400 * 30), '/');
