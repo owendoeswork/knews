@@ -1,5 +1,5 @@
 <?php
-	if(!isset($_COOKIE['theme']) && $_COOKIE['consent'] == '1' && isset($_COOKIE['consent'])) {
+	if(!isset($_COOKIE['theme']) && isset($_COOKIE['consent']) && $_COOKIE['consent'] == '1') {
 		setcookie('theme', 'default', time() + (86400 * 30), '/');
 	}
 	
