@@ -10,3 +10,6 @@ Create a social media network that doesn't rely on harvesting and selling user d
 - Release to public
 - Add anti-spam features
 - Add API for external use
+# Special Thanks
+A Special Thanks to the following people for helping me make this possible :)
+- https://github.com/MyYellowRockisAlive
