@@ -3,6 +3,8 @@ header("Content-type: text/css");
 
 include "../settings.php";
 
+// test commit
+
 if(isset($_COOKIE['theme'])) {
 	if($_COOKIE['theme'] == 'default') {
 		$color = 'black';
