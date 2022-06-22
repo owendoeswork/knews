@@ -14,8 +14,8 @@
 			<a href="articles">Articles</a>
 			<a href="donate.php">Donate</a>
 			<a href="about.php">About</a>
-			<a href="login">Log In</a>
-			<a href="register">Register</a>
+			<a href="login.php">Log In</a>
+			<a href="register.php">Register</a>
 		</div>
 		<?php
 			if(isset($_COOKIE['consent']) && $_COOKIE['consent'] == '1'){
