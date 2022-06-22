@@ -10,11 +10,11 @@
 			<p style="margin-top:-20px; margin-left:20px;">Your gateway to information</p>
 		</logo>
 		<div class="topmenubar">
-			<a href="index">Homepage</a>
-			<a href="articles">Articles</a>
+			<a href="index.php">Homepage</a>
+			<a href="articles.php">Articles</a>
 			<a href="donate.php">Donate</a>
-			<a href="about">About</a>
-			<a href="login">Log In</a>
+			<a href="about.php">About</a>
+			<a href="login.php">Log In</a>
 			<a href="register">Register</a>
 		</div>
 		<?php
