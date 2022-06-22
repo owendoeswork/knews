@@ -13,7 +13,7 @@
 			<a href="index">Homepage</a>
 			<a href="articles">Articles</a>
 			<a href="donate.php">Donate</a>
-			<a href="about">About</a>
+			<a href="about.php">About</a>
 			<a href="login">Log In</a>
 			<a href="register">Register</a>
 		</div>
