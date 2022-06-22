@@ -6,7 +6,7 @@
 <?php
 	include "headerbottom.php";
 ?>
-		
+		// Random test commit thingy to make sure I can commit
 		<div class="messagebox">
 			<h2 style="margin: 20px;"><img src="assets/images/pin-removebg.png" style="width: 32px;">Welcome to knews.place</h2>
 			<p style="margin: 20px;">knews (pronounced 'news') is the combintation of the word 'news' and 'know'. 
