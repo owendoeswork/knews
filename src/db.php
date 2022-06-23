@@ -3,7 +3,7 @@
 $server = 'localhost';
 $username = 'root';
 $password = '';
-$database = 'textlibrary';
+$database = 'knews';
 
 $conn = new mysqli($server, $username, $password, $database);
 
