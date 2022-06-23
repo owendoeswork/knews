@@ -1,5 +1,4 @@
 <?php
-	include "settings.php";
 	include "headertop.php";
 ?>
 		<title>knews.place - Donate</title>

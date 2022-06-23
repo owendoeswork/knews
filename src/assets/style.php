@@ -1,8 +1,6 @@
 <?php
 header("Content-type: text/css");
 
-include "../settings.php";
-
 if(isset($_COOKIE['theme'])) {
 	if($_COOKIE['theme'] == 'default') {
 		$color = 'black';
