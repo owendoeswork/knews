@@ -1,12 +1,8 @@
-<title>knews.place - Donate</title>
-
 <?php
 	include "settings.php";
 	include "headertop.php";
 	include 'db.php';
 	
-	echo 'Connection';
-
 	$title = "";
 	$date = "";
 	$poster = "";
