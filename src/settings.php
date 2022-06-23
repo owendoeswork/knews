@@ -6,6 +6,7 @@
 		// i did it
 		//thanks :)
 		// ofc bro, hows it going btw
+		//im good bro, thanks for asking. How are you?
 		$theme = htmlspecialchars($_GET['theme']);
 		setcookie('theme', $theme, time() + (86400 * 30), '/');
 		header("Location: index");
