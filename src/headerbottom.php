@@ -10,12 +10,20 @@
 			<p style="margin-top:-20px; margin-left:20px;">Your gateway to information</p>
 		</logo>
 		<div class="topmenubar">
+<<<<<<< HEAD
 			<a href="index.php">Homepage</a>
+=======
+			<a href="index">Homepage</a>
+>>>>>>> main
 			<a href="articles.php">Articles</a>
 			<a href="donate.php">Donate</a>
 			<a href="about.php">About</a>
 			<a href="login.php">Log In</a>
+<<<<<<< HEAD
 			<a href="register">Register</a>
+=======
+			<a href="register.php">Register</a>
+>>>>>>> main
 		</div>
 		<?php
 			if(isset($_COOKIE['consent']) && $_COOKIE['consent'] == '1'){

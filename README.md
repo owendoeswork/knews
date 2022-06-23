@@ -14,3 +14,4 @@ Create a social media network that doesn't rely on harvesting and selling user d
 A Special Thanks to the following people for helping me make this possible :)
 - https://github.com/MyYellowRockisAlive
 - https://github.com/liamhtml
+- https://github.com/MaxxDoShark
