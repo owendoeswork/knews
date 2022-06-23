@@ -11,7 +11,7 @@
 		</logo>
 		<div class="topmenubar">
 			<a href="index">Homepage</a>
-			<a href="articles">Articles</a>
+			<a href="articles.php">Articles</a>
 			<a href="donate.php">Donate</a>
 			<a href="about.php">About</a>
 			<a href="login.php">Log In</a>
