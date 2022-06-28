@@ -1,4 +1,7 @@
 <?php
+
+	include "session.php";
+
 	if(!isset($_COOKIE['theme']) && isset($_COOKIE['consent']) && $_COOKIE['consent'] == '1') {
 		setcookie('theme', 'default', time() + (86400 * 30), '/');
 	} else if(isset($_COOKIE['consent']) && $_COOKIE['consent'] == '1' && !empty($_GET['theme'])){

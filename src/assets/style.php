@@ -141,7 +141,7 @@ logo {
 	transition: background-color 1s, color 1s;
 }
 
-.post h2,p {
+.post h2, p {
 	margin: 20px;
 }
 
@@ -156,7 +156,7 @@ logo {
 	color: <?=$postcolor?>;	
 }
 
-.text h2,p {
+.text h2, p {
 	margin: 20px;
 }
 
@@ -172,9 +172,7 @@ logo {
 }
 
 .messagebox h2 {
-
 	color: <?=$bcolour?>
-
 }
 
 svg {

@@ -1,4 +1,5 @@
 <?php
+	include "session.php";
 	include "headertop.php";
 	include 'db.php';
 	
@@ -32,7 +33,7 @@
 				Posted by: ' . $poster . '<br>
 				Authored by: ' . $author . '</p>
 				<hr>
-				<p>' . $text . '<p>
+				<p>' . $text . '</p>
 		</div>';
 	} else {
 		
