@@ -5,7 +5,7 @@ Create a social media network that doesn't rely on harvesting and selling user d
 # Feature Roadmap
 - Add accounts login and registration
 - Add posting abilities
-- Customize themes using style.php and settings.php utilizing ~~PHP cookies~~ session data
+- Customize themes using style.php and settings.php utilizing PHP cookies ~~session data~~
 - SECURE CODE FROM XSS
 - Release to public
 - Add anti-spam features
